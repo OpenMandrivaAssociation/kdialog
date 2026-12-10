@@ -17,6 +17,9 @@ Source0:	http://download.kde.org/%{stable}/release-service/%{version}/src/kdialo
 %endif
 BuildRequires:	cmake(ECM)
 BuildRequires:	cmake(KF6KIO)
+BuildRequires:	cmake(KF6GuiAddons)
+BuildRequires:	cmake(KF6IconThemes)
+BuildRequires:	cmake(KF6WindowSystem)
 BuildRequires:	cmake(KF6DBusAddons)
 BuildRequires:	cmake(KF6TextWidgets)
 BuildRequires:	cmake(KF6Notifications)
